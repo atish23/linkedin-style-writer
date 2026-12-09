@@ -87,6 +87,12 @@ The agent will automatically produce:
 python3 scripts/md_to_linkedin.py draft.md output.txt
 ```
 
+#### Generate the Warm Bento animated GIF (Pillow only, no Remotion needed):
+```bash
+python3 scripts/generate_bento_gif.py --example > post.json   # edit the card text
+python3 scripts/generate_bento_gif.py --config post.json --output post_animated.gif
+```
+
 #### Generate a clean developer graphic:
 ```bash
 python3 scripts/generate_infographic.py --output output/developer_cheat_sheet.jpg
@@ -101,6 +107,7 @@ linkedin-style-writer/
 ├── SKILL.md                          # The core agent skill definition
 ├── scripts/
 │   ├── md_to_linkedin.py             # Markdown → Unicode + U+2800 spacer converter
+│   ├── generate_bento_gif.py         # Warm Bento animated GIF generator (Pillow, 800x540, <500 KB)
 │   └── generate_infographic.py       # Programmatic 1200x1200 developer graphic generator
 ├── setup/
 │   └── install.sh                    # Multi-agent installer script

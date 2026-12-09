@@ -117,6 +117,7 @@ Never open with passive market commentary or third-party press releases.
   - **ALWAYS generate ONLY an animated Remotion GIF (`.gif`) for LinkedIn posts.**
   - **NEVER waste time generating static images (`.jpg` / `.png`) unless explicitly asked by the user.**
   - The animated GIF in our Warm Bento style is the exclusive default visual format.
+- **No-Remotion Fallback**: If Remotion is not installed, run `python3 scripts/generate_bento_gif.py --config post.json --output <slug>_animated.gif` (Pillow only). It follows the same spec below (800x540, Warm Bento palette, zero blank frames, ambient looping dots, under 500 KB). Use `--example` to print a config template.
 - **Remotion Animated GIF Specifications (The Signature Standard)**:
   - **Tooling**: Built and rendered using Remotion (`npx remotion render`).
   - **Persistent Architecture (Zero Blank Frames)**: All bento cards, titles, and diagrams must be 100% visible and readable from frame 0 so mobile viewers capture the full context in the first second. Never start blank or sequentially reveal empty cards.
